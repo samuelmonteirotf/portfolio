@@ -11,9 +11,9 @@ const geistMono = Geist_Mono({
 /* Metadados estáticos em PT (público primário); o conteúdo da página troca
  * de idioma no cliente e o <html lang> é atualizado pelo LanguageProvider. */
 const SITE_URL = 'https://monteirotf.com'
-const TITLE = 'Samuel Monteiro | Engenheiro Full-Stack e DevOps'
+const TITLE = 'Samuel Monteiro | Engenheiro Full-Stack e DevSecOps'
 const DESCRIPTION =
-  'Produto em Next.js, React e FastAPI. Infraestrutura de edge com Cloudflare Workers, Docker e Rust. Portfólio com projetos em produção. Curitiba, Brasil.'
+  'Dev full stack com foco em segurança, CTO e cofundador da TessTrade. Produto em React, Node e Rust, infraestrutura em AWS, Docker e Cloudflare. Curitiba, Brasil.'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     siteName: 'Samuel Monteiro',
     locale: 'pt_BR',
     type: 'website',
-    images: [{ url: '/og.png', width: 1200, height: 630, alt: 'Samuel Monteiro, Engenheiro Full-Stack e DevOps' }],
+    images: [{ url: '/og.png', width: 1200, height: 630, alt: 'Samuel Monteiro, Engenheiro Full-Stack e DevSecOps' }],
   },
   twitter: {
     card: 'summary_large_image',
@@ -64,7 +64,7 @@ const personJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Person',
   name: 'Samuel Monteiro',
-  jobTitle: 'Engenheiro Full-Stack e DevOps',
+  jobTitle: 'Engenheiro Full-Stack e DevSecOps',
   url: SITE_URL,
   email: 'mailto:samuel@monteirotf.com',
   address: { '@type': 'PostalAddress', addressLocality: 'Curitiba', addressCountry: 'BR' },
@@ -73,7 +73,8 @@ const personJsonLd = {
     'https://www.linkedin.com/in/smonteiro-jr/',
   ],
   knowsAbout: [
-    'DevOps',
+    'DevSecOps',
+    'Application Security',
     'Edge Security',
     'Cloudflare Workers',
     'Next.js',
