@@ -169,7 +169,7 @@ export const profile = {
  * ------------------------------------------------------------------ */
 const modes: Record<ModeKey, Mode<L>> = {
   devops: {
-    role: l("Engenheiro DevOps e Segurança na Edge", "DevOps & Edge Security Engineer"),
+    role: l("Engenheiro DevSecOps e Segurança na Edge", "DevSecOps & Edge Security Engineer"),
     tagline: l(
       "Defendo sistemas na borda da rede. Meu firewall de bots roda em Cloudflare Workers e decide na própria edge o que passa, o que é desafiado e o que é bloqueado, sem pagar por Bot Management.",
       "I defend systems at the network edge. My bot firewall runs on Cloudflare Workers and decides right at the edge what passes, what gets challenged, and what gets blocked, without paying for Bot Management.",
@@ -244,7 +244,7 @@ const modes: Record<ModeKey, Mode<L>> = {
     ),
   },
   all: {
-    role: l("Engenheiro Full-Stack e DevOps", "Full-Stack & DevOps Engineer"),
+    role: l("Engenheiro Full-Stack e DevSecOps", "Full-Stack & DevSecOps Engineer"),
     tagline: l(
       "A maioria dos produtos precisa de dois engenheiros: um para construir e outro para manter no ar. Eu faço os dois. A interface em Next.js e o firewall que a protege saem das mesmas mãos.",
       "Most products need two engineers: one to build it and one to keep it running. I do both. The Next.js interface and the firewall protecting it come from the same pair of hands.",
@@ -262,8 +262,8 @@ const modes: Record<ModeKey, Mode<L>> = {
     focus: l("A stack inteira", "The whole stack"),
     summary: [
       l(
-        "Engenheiro full-stack e especialista em DevOps e edge na mesma pessoa: entrego o produto e a plataforma em que ele roda.",
-        "Full-stack engineer and DevOps and edge specialist in one: I deliver the product and the platform it runs on.",
+        "Dev full stack com foco em segurança, CTO e cofundador da TessTrade: entrego o produto e a plataforma em que ele roda.",
+        "Full-stack engineer focused on security, CTO and co-founder of TessTrade: I deliver the product and the platform it runs on.",
       ),
       l(
         "Vou do frontend ao banco de dados (Next.js, React, FastAPI, Node, PostgreSQL) e cuido da infraestrutura por baixo (Docker, Cloudflare Workers, Tailscale, WireGuard, Caddy, hardening).",
@@ -646,18 +646,18 @@ jobs:
 const projects: Project<L>[] = [
   {
     title: l("TessTrade (Trading Algorítmico)", "TessTrade (Algorithmic Trading)"),
-    context: l("TessTrade-Corp · No ar", "TessTrade-Corp · Live"),
+    context: l("CTO e cofundador · No ar", "CTO & co-founder · Live"),
     problem: l(
       "Traders quantitativos não tinham um único lugar para escrever, testar e compartilhar estratégias: backtesting exige processar séries históricas pesadas em paralelo, e a interface precisa continuar fluida recebendo ticks em alta frequência.",
       "Quantitative traders had no single place to write, test, and share strategies: backtesting requires processing heavy historical series in parallel, and the interface must stay fluid while receiving high-frequency ticks.",
     ),
     solution: l(
-      "Arquitetei a plataforma completa: engine de simulação multithread em Rust para Monte Carlo e processamento de ticks, indicadores em Python executados em sandbox e ligados à engine via FFI/RPC, e um workspace modular em React com Monaco Editor para desenvolver estratégias no próprio navegador. Séries temporais em TimescaleDB, identidade com Clerk, estado com Zustand e TanStack Query. Código fechado por política corporativa.",
-      "I architected the whole platform: a multithreaded Rust simulation engine for Monte Carlo and tick processing, Python indicators running in a sandbox and connected to the engine via FFI/RPC, and a modular React workspace with Monaco Editor for developing strategies right in the browser. Time series in TimescaleDB, identity with Clerk, state with Zustand and TanStack Query. Source code withheld under corporate policy.",
+      "Como CTO e cofundador, arquitetei a plataforma completa: backend em Rust (Axum, Tokio) com workers de backtest, otimização e Monte Carlo coordenados por fila no Redis, estratégias em Python executadas dentro da engine via PyO3, ingestão de dados de mercado em TimescaleDB, ponte de execução com o MetaTrader 5 e um workspace em React com Monaco Editor para desenvolver estratégias no próprio navegador. Código fechado.",
+      "As CTO and co-founder, I architected the whole platform: a Rust backend (Axum, Tokio) with backtest, optimization and Monte Carlo workers coordinated through a Redis queue, Python strategies running inside the engine via PyO3, market data ingestion into TimescaleDB, an execution bridge to MetaTrader 5, and a React workspace with Monaco Editor for developing strategies right in the browser. Source code is private.",
     ),
     impact: [
       { label: l("Engine de simulação", "Simulation engine"), value: l("Rust multithread", "Multithreaded Rust") },
-      { label: l("Estratégias no navegador", "Strategies in the browser"), value: same("Monaco + sandbox Python") },
+      { label: l("Estratégias no navegador", "Strategies in the browser"), value: same("Monaco + Python via PyO3") },
       { label: l("Séries temporais", "Time series"), value: same("TimescaleDB") },
     ],
     stack: ["Rust · Axum", "React", "TypeScript", "Python", "TimescaleDB", "Three.js", "Docker"],
@@ -676,14 +676,14 @@ const projects: Project<L>[] = [
   },
   {
     title: l("6ID (Ecossistema Distribuído)", "6ID (Distributed Ecosystem)"),
-    context: l("6ID Trading Solutions · Corporativo", "6ID Trading Solutions · Corporate"),
+    context: l("6ID · Freelance", "6ID · Freelance"),
     problem: l(
       "Plataformas de trading precisavam gerenciar licenças, autenticar usuários e administrar operações em três frentes ao mesmo tempo: uma API central, um console web e um cliente desktop rodando na máquina de cada usuário.",
       "Trading platforms needed to manage licenses, authenticate users, and run administration across three fronts at once: a central API, a web console, and a desktop client running on each user's machine.",
     ),
     solution: l(
-      "Projetei o ecossistema inteiro: backend assíncrono em FastAPI com SQLAlchemy e Asyncpg para validação concorrente de licenças, console de administração em Next.js com validação espelhada entre Pydantic e Zod, e o cliente Windows em WPF no .NET 8, compilado com ReadyToRun num binário único e enxuto. Código fechado por política de segurança corporativa.",
-      "I designed the entire ecosystem: an asynchronous FastAPI backend with SQLAlchemy and Asyncpg for concurrent license validation, a Next.js administration console with validation mirrored between Pydantic and Zod, and a Windows WPF client on .NET 8, compiled with ReadyToRun into a single lean binary. Source code withheld under corporate security policy.",
+      "Comecei como freelancer e projetei o ecossistema inteiro: backend assíncrono em FastAPI com SQLAlchemy e Asyncpg para validação concorrente de licenças, console de administração em Next.js com validação espelhada entre Pydantic e Zod, e o cliente Windows em WPF no .NET 8, compilado com ReadyToRun num binário único e enxuto. Depois de um ataque em produção, conduzi a resposta e blindei a infraestrutura. O cliente virou meu sócio na TessTrade. Código fechado.",
+      "I started as a freelancer and designed the entire ecosystem: an asynchronous FastAPI backend with SQLAlchemy and Asyncpg for concurrent license validation, a Next.js administration console with validation mirrored between Pydantic and Zod, and a Windows WPF client on .NET 8, compiled with ReadyToRun into a single lean binary. After an attack in production, I led the response and hardened the infrastructure. The client became my partner at TessTrade. Source code is private.",
     ),
     impact: [
       { label: l("Arquitetura", "Architecture"), value: l("API + console web + desktop", "API + web console + desktop") },
@@ -761,30 +761,48 @@ const projects: Project<L>[] = [
 
 const experiences: Experience<L>[] = [
   {
-    role: l("Engenheiro de Automação & Desenvolvedor Full Stack", "Automation Engineer & Full Stack Developer"),
+    role: l("Desenvolvedor Full Stack", "Full Stack Developer"),
+    company: "Senha Digital",
+    period: l("mai de 2026 até o presente", "May 2026 to Present"),
+    description: l(
+      "Construí o nf-auto, sistema de emissão de NF-e e NFS-e com Fastify, Vue, PostgreSQL com RLS, Cognito, KMS e infraestrutura na AWS em Terraform. Conduzi uma auditoria de segurança interna, corrigi vulnerabilidades críticas, implantei MFA, WAF e monitoramento no CloudWatch e atuei na resposta a um incidente em produção.",
+      "Built nf-auto, an electronic invoicing system (NF-e and NFS-e) with Fastify, Vue, PostgreSQL with RLS, Cognito, KMS and AWS infrastructure in Terraform. Led an internal security audit, fixed critical vulnerabilities, rolled out MFA, WAF and CloudWatch monitoring, and worked on the response to a production incident.",
+    ),
+  },
+  {
+    role: l("CTO e Cofundador", "CTO & Co-founder"),
+    company: "TessTrade",
+    period: l("out de 2025 até o presente · meio período", "Oct 2025 to Present · part-time"),
+    description: l(
+      "Arquitetura e desenvolvimento de toda a plataforma de análise e backtest: backend em Rust com workers de backtest, otimização e Monte Carlo, estratégias em Python via PyO3, TimescaleDB, front-end em React e integração de execução com o MetaTrader 5. Infraestrutura própria em VPS Linux com Docker, Nginx e Cloudflare.",
+      "Architecture and development of the whole analysis and backtesting platform: Rust backend with backtest, optimization and Monte Carlo workers, Python strategies via PyO3, TimescaleDB, a React front end and execution through MetaTrader 5. Self-managed infrastructure on a Linux VPS with Docker, Nginx and Cloudflare.",
+    ),
+  },
+  {
+    role: l("Desenvolvedor Full Stack e Infraestrutura", "Full Stack & Infrastructure Developer"),
     company: "Freelancer",
-    period: l("2022 até o presente", "2022 to Present"),
+    period: l("2021 a abr de 2026", "2021 to Apr 2026"),
     description: l(
-      "Arquitetei e implantei ecossistemas de microsserviços usando FastAPI e Node.js em containers Docker, reduzindo o tempo de processamento de requisições em 40%. Projetei redes mesh privadas (Tailscale VPN) com autenticação mTLS para VPS Debian e estruturei pipelines de deploy automatizado com Docker e Caddy, cortando o tempo de deploy em 70%.",
-      "Architected and deployed microservices ecosystems using FastAPI and Node.js in Docker containers, reducing request processing time by 40%. Designed private mesh networks (Tailscale VPN) with mTLS authentication for Debian VPS instances, and structured automated deployment pipelines using Docker and Caddy, cutting deployment time by 70%.",
+      "Projetos sob demanda de desenvolvimento web e infraestrutura. Para a 6ID, construí o backend de licenciamento em FastAPI e PostgreSQL, conduzi a resposta a um ataque em produção e blindei a infraestrutura com webhooks autenticados, portas fechadas e Cloudflare Tunnel; o cliente virou meu sócio. Também entreguei front-ends em React, Next.js e Vue, APIs em Node.js e servidores Linux com Docker, Caddy e Tailscale.",
+      "On-demand web development and infrastructure projects. For 6ID, I built the licensing backend in FastAPI and PostgreSQL, led the response to a production attack and hardened the infrastructure with authenticated webhooks, closed ports and Cloudflare Tunnel; the client became my business partner. I also shipped React, Next.js and Vue front ends, Node.js APIs and Linux servers with Docker, Caddy and Tailscale.",
     ),
   },
   {
-    role: l("Analista de Suporte / Administrador de Dados", "Support Analyst / Data Administrator"),
-    company: "CNI Tecnologia e Software",
-    period: l("jun a dez de 2024", "Jun to Dec 2024"),
+    role: l("Analista de Suporte Computacional", "Technical Support Analyst"),
+    company: "CNI Tecnologia",
+    period: l("jan a dez de 2024", "Jan to Dec 2024"),
     description: l(
-      "Administrei servidores e políticas de segurança de redes Linux/Windows, reduzindo incidentes em 25% com hardening de conexões. Desenvolvi scripts Bash e Python para automação de backups e telemetria de hardware, poupando 15 horas semanais de esforço manual, e otimizei queries em SQL Server e PostgreSQL, acelerando relatórios em 50%.",
-      "Managed servers and network security policies for Linux/Windows environments, reducing incidents by 25% through connection hardening. Developed Bash and Python scripts for backup automation and hardware telemetry, saving 15 hours of weekly manual effort, while optimizing SQL Server and PostgreSQL queries, speeding up reports by 50%.",
+      "Suporte técnico especializado ao sistema Control iD de ponto eletrônico, scripts e automações em Bash e Python para processos internos e rotinas de backup, e manutenção de consultas em SQL Server e PostgreSQL.",
+      "Specialized technical support for the Control iD time-tracking system, Bash and Python scripts automating internal processes and backup routines, and query maintenance on SQL Server and PostgreSQL.",
     ),
   },
   {
-    role: l("Analista de Suporte & Desenvolvedor Web", "Support Analyst & Web Developer"),
+    role: l("Administrador de Dados", "Data Administrator"),
     company: "Vip Informática",
-    period: l("2017 a 2021", "2017 to 2021"),
+    period: l("fev de 2017 a jan de 2021", "Feb 2017 to Jan 2021"),
     description: l(
-      "Administrei bancos de dados operacionais PostgreSQL e SQL Server, reduzindo downtime com rotinas automáticas de backup. Desenvolvi e mantive ferramentas internas em Node.js e PHP, acelerando o tempo de resposta das APIs em 35% e mitigando 30% dos chamados repetitivos de suporte.",
-      "Administered operational PostgreSQL and SQL Server databases, reducing downtime with automated backup routines. Developed and maintained internal tools in Node.js and PHP, decreasing API response times by 35% and mitigating 30% of repetitive support tickets.",
+      "Projeto e manutenção de bancos de dados PostgreSQL e SQL Server com rotinas automáticas de backup, relatórios para a diretoria e desenvolvimento de sites e ferramentas internas.",
+      "Designed and maintained PostgreSQL and SQL Server databases with automated backup routines, built reports for leadership, and developed websites and internal tools.",
     ),
   },
 ]
@@ -800,7 +818,7 @@ const certifications: Certification<L>[] = [
   },
   {
     name: l("Bacharelado em Direito", "Bachelor of Laws (LL.B.)"),
-    issuer: l("UNISEPE (2017 a 2021)", "UNISEPE (2017 to 2021)"),
+    issuer: l("UNISEPE (2016 a 2021)", "UNISEPE (2016 to 2021)"),
   },
 ]
 
@@ -835,7 +853,7 @@ const ui: UiStrings<L> = {
     experienceValue: l("4+ anos", "4+ years"),
     focusLabel: l("Foco", "Focus"),
     locationLabel: l("Localização", "Location"),
-    available: l("Disponível para projetos", "Available for projects"),
+    available: l("Aberto a vagas remotas", "Open to remote roles"),
   },
   sections: {
     infra: {
@@ -861,17 +879,17 @@ const ui: UiStrings<L> = {
       ),
     },
     experience: {
-      title: l("Trajetória e Certificações", "Trajectory & Certifications"),
+      title: l("Trajetória e Formação", "Experience & Education"),
       description: l(
-        "Das operações de infraestrutura à engenharia de plataforma e confiabilidade.",
-        "From infrastructure operations to platform and reliability engineering.",
+        "Do suporte e dos dados à engenharia de produto e segurança.",
+        "From support and data to product and security engineering.",
       ),
     },
     contact: {
       title: l("Contato", "Contact"),
       description: l(
-        "Disponível para conversar sobre produto, infraestrutura e confiabilidade. Resposta direta pelos canais abaixo.",
-        "Available to talk about product, infrastructure, and reliability. Direct response through the channels below.",
+        "Aberto a vagas remotas de full stack e DevSecOps. Resposta direta pelos canais abaixo.",
+        "Open to remote full-stack and DevSecOps roles. Direct response through the channels below.",
       ),
     },
   },
@@ -954,7 +972,7 @@ const ui: UiStrings<L> = {
       },
     },
   },
-  experienceSection: { certifications: l("Certificações", "Certifications") },
+  experienceSection: { certifications: l("Formação", "Education") },
   contactSection: {
     lead: l("Vamos construir algo.", "Let's build something."),
     copy: l("Copiar e-mail", "Copy email"),

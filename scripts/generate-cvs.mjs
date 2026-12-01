@@ -96,34 +96,50 @@ const BASE = {
     },
     jobs: [
       {
-        role: "Engenheiro de Automação & Desenvolvedor Full Stack",
+        role: "Desenvolvedor Full Stack",
+        company: "Senha Digital",
+        date: "Maio de 2026 até o presente",
+        bullets: [
+          "Construí o nf-auto, sistema de emissão de NF-e e NFS-e com Fastify, Vue, PostgreSQL com RLS, Cognito e KMS, com infraestrutura na AWS em Terraform.",
+          "Conduzi uma auditoria de segurança interna e corrigi vulnerabilidades críticas nas aplicações.",
+          "Implantei MFA, WAF e monitoramento com AWS CloudWatch, e atuei na resposta a um incidente de segurança em produção.",
+        ],
+      },
+      {
+        role: "CTO e Cofundador",
+        company: "TessTrade",
+        date: "Outubro de 2025 até o presente · meio período",
+        bullets: [
+          "Arquitetura e desenvolvimento de toda a plataforma de análise e backtest: backend em Rust (Axum, Tokio) com workers de backtest, otimização e Monte Carlo coordenados por fila no Redis.",
+          "Estratégias em Python executadas dentro da engine via PyO3, ingestão de dados de mercado em TimescaleDB e integração de execução com o MetaTrader 5 via Expert Advisor.",
+          "Front-end em React com Monaco Editor e PWA; infraestrutura própria em VPS Linux com Docker, Nginx e Cloudflare.",
+        ],
+      },
+      {
+        role: "Desenvolvedor Full Stack e Infraestrutura",
         company: "Freelancer",
-        date: "Abril de 2022 até o presente",
+        date: "2021 a Abril de 2026",
         bullets: [
-          "Arquitetei e implantei ecossistemas de microsserviços usando FastAPI e Node.js em containers Docker, reduzindo o tempo de processamento de requisições em 40%.",
-          "Projetei e implementei uma rede mesh privada (Tailscale VPN) com autenticação mTLS para conectar hosts locais a servidores VPS Debian, blindando o tráfego de dados sensíveis.",
-          "Desenvolvi o Cortex-Nexus, um pipeline de automação (n8n, Python, IA) de extração e qualificação de leads, alcançando 99.7% de entregabilidade e processando mais de 3.000 leads/mês.",
-          "Estruturei o Parana-Leads, com deploy automatizado em contêineres Docker usando Caddy como proxy reverso com SSL automático, reduzindo o tempo de deploy de novos ambientes em 70%.",
+          "6ID: backend de licenciamento em FastAPI e PostgreSQL com integração de pagamentos via webhook. Conduzi a resposta a um ataque em produção e blindei a infraestrutura (webhooks autenticados, portas fechadas, Cloudflare Tunnel). O cliente virou meu sócio na TessTrade.",
+          "Front-ends em React, Next.js e Vue, APIs em Node.js e FastAPI, e servidores Linux com Docker, Caddy e Tailscale.",
         ],
       },
       {
-        role: "Analista de Suporte / Administrador de Dados",
-        company: "CNI Tecnologia e Software",
-        date: "Junho de 2024 a Dezembro de 2024",
+        role: "Analista de Suporte Computacional",
+        company: "CNI Tecnologia",
+        date: "Janeiro a Dezembro de 2024",
         bullets: [
-          "Administrei servidores e políticas de segurança de redes Linux/Windows, reduzindo incidentes de segurança em 25% através de hardening de conexões e controle de acesso.",
-          "Desenvolvi scripts Bash e Python para automatizar backups periódicos de bancos de dados relacionais e telemetria de performance de hardware, reduzindo o esforço manual de monitoramento em 15 horas semanais.",
-          "Otimizei queries e rotinas de manutenção em bancos de dados SQL Server e PostgreSQL, reduzindo o tempo de carregamento de relatórios gerenciais em 50%.",
+          "Suporte técnico especializado ao sistema Control iD de ponto eletrônico.",
+          "Scripts e automações em Bash e Python para processos internos e rotinas de backup; manutenção de consultas em SQL Server e PostgreSQL.",
         ],
       },
       {
-        role: "Analista de Suporte & Desenvolvedor Web",
+        role: "Administrador de Dados",
         company: "Vip Informática",
         date: "Fevereiro de 2017 a Janeiro de 2021",
         bullets: [
-          "Administrei bancos de dados operacionais (PostgreSQL/SQL Server), implementando rotinas automáticas de backup e reduzindo o tempo de inatividade (downtime) para próximo de zero.",
-          "Desenvolvi e mantive ferramentas internas (Node.js/PHP) com foco em otimização de consultas e tempos de carregamento, acelerando o tempo de resposta das APIs internas em 35%.",
-          "Liderei a reestruturação de processos de suporte de TI e documentação técnica, resultando em uma redução de 30% no volume de chamados repetitivos.",
+          "Projeto e manutenção de bancos de dados PostgreSQL e SQL Server, com rotinas automáticas de backup.",
+          "Relatórios para a diretoria e desenvolvimento de sites e ferramentas internas.",
         ],
       },
     ],
@@ -146,34 +162,50 @@ const BASE = {
     },
     jobs: [
       {
-        role: "Automation Engineer & Full Stack Developer",
+        role: "Full Stack Developer",
+        company: "Senha Digital",
+        date: "May 2026 to Present",
+        bullets: [
+          "Built nf-auto, an electronic invoicing system (NF-e and NFS-e) with Fastify, Vue, PostgreSQL with RLS, Cognito and KMS, on AWS infrastructure written in Terraform.",
+          "Led an internal security audit and fixed critical vulnerabilities across the applications.",
+          "Rolled out MFA, WAF and AWS CloudWatch monitoring, and worked on the response to a production security incident.",
+        ],
+      },
+      {
+        role: "CTO & Co-founder",
+        company: "TessTrade",
+        date: "October 2025 to Present · part-time",
+        bullets: [
+          "Architected and built the whole analysis and backtesting platform: Rust backend (Axum, Tokio) with backtest, optimization and Monte Carlo workers coordinated through a Redis queue.",
+          "Python strategies running inside the engine via PyO3, market data ingestion into TimescaleDB, and order execution through MetaTrader 5 with an Expert Advisor.",
+          "React front end with Monaco Editor, installable as a PWA; self-managed infrastructure on a Linux VPS with Docker, Nginx and Cloudflare.",
+        ],
+      },
+      {
+        role: "Full Stack & Infrastructure Developer",
         company: "Freelancer",
-        date: "April 2022 to Present",
+        date: "2021 to April 2026",
         bullets: [
-          "Architected and deployed microservices ecosystems using FastAPI and Node.js in Docker containers, reducing request processing times by 40%.",
-          "Designed and implemented a private mesh network (Tailscale VPN) with mTLS authentication to connect local hosts to Debian VPS servers, securing sensitive data traffic.",
-          "Developed Cortex-Nexus, an automation pipeline (n8n, Python, AI) for lead extraction and qualification, achieving 99.7% deliverability and processing 3,000+ leads per month.",
-          "Structured Parana-Leads, with automated deployment in Docker containers using Caddy as a reverse proxy with automatic SSL, reducing deployment time for new environments by 70%.",
+          "6ID: licensing backend in FastAPI and PostgreSQL with webhook payment integration. Led the response to a production attack and hardened the infrastructure (authenticated webhooks, closed ports, Cloudflare Tunnel). The client became my business partner at TessTrade.",
+          "React, Next.js and Vue front ends, Node.js and FastAPI APIs, and Linux servers with Docker, Caddy and Tailscale.",
         ],
       },
       {
-        role: "Support Analyst / Database Administrator",
-        company: "CNI Tecnologia e Software",
-        date: "June 2024 to December 2024",
+        role: "Technical Support Analyst",
+        company: "CNI Tecnologia",
+        date: "January to December 2024",
         bullets: [
-          "Administered Linux/Windows network security policies and servers, reducing security incidents by 25% through connection hardening and access control.",
-          "Developed Bash and Python scripts to automate relational database backups and hardware performance telemetry, reducing manual monitoring effort by 15 hours per week.",
-          "Optimized queries and maintenance routines in SQL Server and PostgreSQL databases, reducing management report load times by 50%.",
+          "Specialized technical support for the Control iD time-tracking system.",
+          "Bash and Python scripts automating internal processes and backup routines; query maintenance on SQL Server and PostgreSQL.",
         ],
       },
       {
-        role: "Support Analyst & Web Developer",
+        role: "Data Administrator",
         company: "Vip Informática",
         date: "February 2017 to January 2021",
         bullets: [
-          "Administered operational databases (PostgreSQL/SQL Server), implementing automatic backup routines and reducing downtime to near zero.",
-          "Developed and maintained internal tools (Node.js/PHP) focused on query and load time optimization, accelerating internal API response times by 35%.",
-          "Led the restructuring of IT support processes and technical documentation, resulting in a 30% reduction in repetitive support tickets.",
+          "Designed and maintained PostgreSQL and SQL Server databases with automated backup routines.",
+          "Built reports for leadership and developed websites and internal tools.",
         ],
       },
     ],
@@ -223,7 +255,7 @@ const PROJECTS = {
     tesstrade: {
       name: "TessTrade: Plataforma de Trading Algorítmico",
       stack: "Rust / React / Python / TimescaleDB",
-      text: "Plataforma no ar em tesstrade.com que une rede social, ambiente de desenvolvimento quantitativo e backtesting: engine de simulação multithread em Rust, indicadores em Python executados em sandbox e ligados à engine via FFI/RPC, e workspace em React com Monaco Editor para desenvolver estratégias no navegador.",
+      text: "Plataforma no ar em tesstrade.com, onde sou CTO e cofundador: backend em Rust com workers de backtest, otimização e Monte Carlo, estratégias em Python via PyO3, TimescaleDB, workspace em React com Monaco Editor e execução de ordens pelo MetaTrader 5.",
     },
     sixid: {
       name: "6ID: Ecossistema de Licenças para Trading",
@@ -260,7 +292,7 @@ const PROJECTS = {
     tesstrade: {
       name: "TessTrade: Algorithmic Trading Platform",
       stack: "Rust / React / Python / TimescaleDB",
-      text: "Live platform at tesstrade.com combining social features, a quantitative development environment, and backtesting: multithreaded Rust simulation engine, sandboxed Python indicators connected to the engine via FFI/RPC, and a React workspace with Monaco Editor for authoring strategies in the browser.",
+      text: "Live platform at tesstrade.com, where I am CTO and co-founder: Rust backend with backtest, optimization and Monte Carlo workers, Python strategies via PyO3, TimescaleDB, a React workspace with Monaco Editor, and order execution through MetaTrader 5.",
     },
     sixid: {
       name: "6ID: License Ecosystem for Trading Platforms",
@@ -298,61 +330,29 @@ const PROJECTS = {
 const PROFILES = {
   pt: {
     devops:
-      "Engenheiro de software com mais de 4 anos de experiência em automação de infraestrutura, administração de sistemas Linux e segurança de redes. No dia a dia, provisiono servidores com Docker e Docker Compose, configuro redes mesh seguras com Tailscale e WireGuard e desenvolvo APIs em Python com FastAPI e em Node.js. Trabalho com foco em SRE, hardening e na eliminação de tarefas manuais repetitivas usando código e telemetria.",
+      "Engenheiro de software com foco em segurança e infraestrutura, CTO e cofundador da TessTrade. Na Senha Digital conduzi uma auditoria de segurança interna, corrigi vulnerabilidades críticas, implantei MFA, WAF e monitoramento no CloudWatch e atuei na resposta a um incidente em produção. No dia a dia trabalho com Docker, Kubernetes, Terraform e AWS, servidores Linux com hardening, Cloudflare Workers na edge e APIs em Python e Node.js.",
     fullstack:
-      "Desenvolvedor Full Stack com mais de 4 anos de experiência construindo APIs de alta performance, microsserviços e interfaces web em TypeScript, com foco em produtos para o mercado financeiro. No backend trabalho com Node.js (TypeScript) e Java/Kotlin (Spring Boot), mensageria com Kafka e RabbitMQ, PostgreSQL, MongoDB e Redis para caching. No frontend, React e Vue.js com foco em UX. Entrego de ponta a ponta: código testado e limpo, pipelines de CI/CD, containers em Docker e Kubernetes e infraestrutura na AWS, com segurança tratada como requisito desde o início. Acostumado a times ágeis (Scrum/Kanban) com autonomia e ownership.",
+      "Desenvolvedor Full Stack com foco em segurança, CTO e cofundador da TessTrade. Construo sistemas e cuido deles em produção, do backend ao deploy: na Senha Digital construí o nf-auto, sistema de emissão de NF-e e NFS-e (Fastify, Vue, PostgreSQL com RLS, Cognito, KMS, Terraform), e conduzi a auditoria de segurança que levou a MFA, WAF e monitoramento. Na TessTrade arquitetei a plataforma inteira em Rust, Python e React, com integração ao MetaTrader 5.",
   },
   en: {
     devops:
-      "Software Engineer with 4+ years of experience in infrastructure automation, Linux systems administration, and network security. Day to day, I provision servers with Docker and Docker Compose, configure secure mesh networks with Tailscale and WireGuard, and build APIs in Python (FastAPI) and Node.js. Focused on Site Reliability Engineering (SRE), operational hardening, and eliminating repetitive manual work through code and telemetry.",
+      "Software engineer focused on security and infrastructure, CTO and co-founder of TessTrade. At Senha Digital I led an internal security audit, fixed critical vulnerabilities, rolled out MFA, WAF and CloudWatch monitoring, and worked on the response to a production incident. Day to day I work with Docker, Kubernetes, Terraform and AWS, hardened Linux servers, Cloudflare Workers at the edge, and APIs in Python and Node.js.",
     fullstack:
-      "Full Stack Developer with 4+ years of experience building high-performance APIs, microservices and web interfaces in TypeScript, focused on financial products. On the backend I work with Node.js (TypeScript) and Java/Kotlin (Spring Boot), messaging with Kafka and RabbitMQ, PostgreSQL, MongoDB and Redis for caching. On the frontend, React and Vue.js with a strong focus on UX. I deliver end to end: clean, tested code, CI/CD pipelines, containers on Docker and Kubernetes and infrastructure on AWS, with security treated as a requirement from day one. Used to agile teams (Scrum/Kanban) with autonomy and ownership.",
-  },
-}
-
-/* ------------------------------- os 3 perfis ------------------------------- */
-
-const FULLSTACK_FREELANCE = {
-  pt: {
-    role: "Desenvolvedor Full Stack & Engenheiro de Automação",
-    company: "Freelancer",
-    date: "Abril de 2022 até o presente",
-    bullets: [
-      "Arquitetei e implantei ecossistemas de microsserviços em Node.js (TypeScript) e FastAPI, conteinerizados com Docker, reduzindo o tempo de processamento de requisições em 40%.",
-      "Desenvolvi APIs RESTful e serviços orientados a eventos com Kafka e RabbitMQ, usando Redis como camada de cache e PostgreSQL/MongoDB para persistência.",
-      "Construí interfaces em React e Vue.js com TypeScript, responsivas e centradas na experiência do usuário, consumindo APIs tipadas com validação via Zod.",
-      "Configurei pipelines de CI/CD com testes automatizados e deploy em AWS com Docker e Kubernetes; no Parana-Leads, o deploy automatizado com Caddy e SSL automático reduziu em 70% o tempo de subir novos ambientes.",
-      "Projetei uma rede mesh privada (Tailscale) com autenticação mTLS conectando hosts locais a servidores na nuvem, blindando o tráfego de dados sensíveis.",
-      "Desenvolvi o Cortex-Nexus, pipeline de automação (n8n, Python, IA) de extração e qualificação de leads com 99,7% de entregabilidade e mais de 3.000 leads/mês.",
-    ],
-  },
-  en: {
-    role: "Full Stack Developer & Automation Engineer",
-    company: "Freelancer",
-    date: "April 2022 to Present",
-    bullets: [
-      "Architected and deployed microservices ecosystems in Node.js (TypeScript) and FastAPI, containerized with Docker, reducing request processing times by 40%.",
-      "Built RESTful APIs and event-driven services with Kafka and RabbitMQ, using Redis as a caching layer and PostgreSQL/MongoDB for persistence.",
-      "Built responsive, user-centered interfaces in React and Vue.js with TypeScript, consuming typed APIs validated with Zod.",
-      "Set up CI/CD pipelines with automated tests and deployments to AWS using Docker and Kubernetes; on Parana-Leads, automated deployment with Caddy and automatic SSL cut new environment setup time by 70%.",
-      "Designed a private mesh network (Tailscale) with mTLS authentication connecting local hosts to cloud servers, securing sensitive data traffic.",
-      "Developed Cortex-Nexus, an automation pipeline (n8n, Python, AI) for lead extraction and qualification with 99.7% deliverability and 3,000+ leads per month.",
-    ],
+      "Full Stack Developer focused on security, CTO and co-founder of TessTrade. I build systems and run them in production, from backend to deploy: at Senha Digital I built nf-auto, an electronic invoicing system (Fastify, Vue, PostgreSQL with RLS, Cognito, KMS, Terraform), and led the security audit that brought MFA, WAF and monitoring. At TessTrade I architected the whole platform in Rust, Python and React, with MetaTrader 5 integration.",
   },
 }
 
 const MODES = {
   devops: {
-    role: { pt: "DevOps & Platform Engineer", en: "DevOps & Platform Engineer" },
+    role: { pt: "DevSecOps & Platform Engineer", en: "DevSecOps & Platform Engineer" },
     skills: ["infra", "edge", "dev", "data"],
     projects: ["aegis", "sentinel", "cortex", "boxopt"],
     file: { pt: "samuel-monteiro-cv-devops-pt.pdf", en: "samuel-monteiro-cv-devops-en.pdf" },
   },
   fullstack: {
-    role: { pt: "Desenvolvedor Full Stack", en: "Full Stack Developer" },
+    role: { pt: "Desenvolvedor Full Stack & DevSecOps", en: "Full Stack & DevSecOps Developer" },
     skills: ["fsBack", "fsFront", "fsData", "fsArch", "fsCloud", "fsQuality", "fsAgile"],
     projects: ["tesstrade", "sixid", "sentinel", "aegis", "realscan"],
-    freelance: FULLSTACK_FREELANCE,
     file: { pt: "Samuel-Monteiro-PTBR.pdf", en: "Samuel-Monteiro-EN.pdf" },
   },
 }
@@ -363,10 +363,8 @@ const MODES = {
 const browser = await chromium.launch().catch(() => chromium.launch({ channel: "chrome" }))
 for (const lang of ["pt", "en"]) {
   for (const [modeKey, mode] of Object.entries(MODES)) {
-    const jobs = mode.freelance ? [mode.freelance[lang], ...BASE[lang].jobs.slice(1)] : BASE[lang].jobs
     const data = {
       ...BASE[lang],
-      jobs,
       role: mode.role[lang],
       profile: PROFILES[lang][modeKey],
       skills: mode.skills.map((k) => SKILLS[lang][k]),
